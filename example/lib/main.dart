@@ -157,18 +157,12 @@ class _MyAppState extends State<MyApp> {
                   alignment:
                       MainAxisAlignment.start, //布局方向，默认MainAxisAlignment.end
                   children: <Widget>[
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('默认App更新'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: checkUpdateDefault,
                     ),
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('默认App更新 + 支持后台更新'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: checkUpdateSupportBackground,
                     ),
                   ],
@@ -177,25 +171,16 @@ class _MyAppState extends State<MyApp> {
                   alignment:
                       MainAxisAlignment.start, //布局方向，默认MainAxisAlignment.end
                   children: <Widget>[
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('调整宽高比'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: checkUpdateRatio,
                     ),
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('强制更新'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: checkUpdateForce,
                     ),
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('自动模式'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: checkUpdateAutoMode,
                     ),
                   ],
@@ -204,18 +189,12 @@ class _MyAppState extends State<MyApp> {
                   alignment:
                       MainAxisAlignment.start, //布局方向，默认MainAxisAlignment.end
                   children: <Widget>[
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('下载时点击取消允许切换下载方式'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: enableChangeDownLoadType,
                     ),
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('显示重试提示弹窗'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: showRetryDialogTip,
                     ),
                   ],
@@ -224,18 +203,12 @@ class _MyAppState extends State<MyApp> {
                   alignment:
                       MainAxisAlignment.start, //布局方向，默认MainAxisAlignment.end
                   children: <Widget>[
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('使用自定义json解析'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: customJsonParse,
                     ),
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('直接传入UpdateEntity进行更新'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: checkUpdateByUpdateEntity,
                     ),
                   ],
@@ -244,18 +217,12 @@ class _MyAppState extends State<MyApp> {
                   alignment:
                       MainAxisAlignment.start, //布局方向，默认MainAxisAlignment.end
                   children: <Widget>[
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('自定义更新弹窗样式'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: customPromptDialog,
                     ),
-                    ElevatedButton(
+                    FilledButton(
                       child: const Text('定时更新'),
-                      style: ButtonStyle(
-                          backgroundColor: WidgetStateProperty.all(
-                              Theme.of(context).primaryColor)),
                       onPressed: timerUpdateTask,
                     ),
                   ],
@@ -271,7 +238,8 @@ class _MyAppState extends State<MyApp> {
   }
 
   final String _updateUrl =
-      'https://gitee.com/xuexiangjys/XUpdate/raw/master/jsonapi/update_test.json';
+        'https://www.argox.com/docfile/iLabelPrint/upgrade/update_info_cn.json';
+     // 'https://gitee.com/xuexiangjys/XUpdate/raw/master/jsonapi/update_test.json';
 
   final String _updateUrl2 =
       'https://gitee.com/xuexiangjys/XUpdate/raw/master/jsonapi/update_forced.json';

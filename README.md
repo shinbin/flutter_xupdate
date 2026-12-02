@@ -1,6 +1,6 @@
 # flutter_xupdate
 
-[![Version](https://img.shields.io/badge/version-3.0.0-blue.svg)](https://pub.dev/packages/flutter_xupdate)
+[![Version](https://img.shields.io/badge/version-3.1.1-blue.svg)](https://github.com/shinbin/flutter_xupdate)
 [![Build Status](https://travis-ci.org/xuexiangjys/flutter_xupdate.svg?branch=master)](https://travis-ci.org/xuexiangjys/flutter_xupdate)
 [![Issue](https://img.shields.io/github/issues/xuexiangjys/flutter_xupdate.svg)](https://github.com/xuexiangjys/flutter_xupdate/issues)
 [![Star](https://img.shields.io/github/stars/xuexiangjys/flutter_xupdate.svg)](https://github.com/xuexiangjys/flutter_xupdate)
@@ -23,20 +23,17 @@ A Flutter plugin for [XUpdate](https://github.com/xuexiangjys/XUpdate) -- Androi
 
 ## Getting Started
 
-You should ensure that you add the `flutter_xupdate` as a dependency in your flutter project.
+To use this fork, add the Git dependency to your app's `pubspec.yaml`.
 
-```
-// pub 集成
-dependencies:
-  flutter_xupdate: ^3.0.0
-
-//github  集成
+```yaml
 dependencies:
   flutter_xupdate:
     git:
-      url: git://github.com/xuexiangjys/flutter_xupdate.git
+      url: https://github.com/shinbin/flutter_xupdate.git
       ref: master
 ```
+
+Run `flutter pub get` after adding the dependency. If your app already tracks this branch, run `flutter pub upgrade flutter_xupdate` to pick up the latest commit.
 
 ## UseCase
 

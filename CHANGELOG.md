@@ -1,3 +1,9 @@
+## 3.1.1
+
+* Resume interrupted Android APK downloads in 1 MiB ranges on servers that support range requests.
+* Update the Android build to Gradle 9.5.0, Android Gradle Plugin 9.3.1 and Kotlin 2.4.20 for Flutter 3.50.
+* Improve button text contrast in the example app.
+
 ## 3.0.0
 
 support flutter 3.0

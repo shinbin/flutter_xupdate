@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'flutter_xupdate'
-  s.version          = '0.0.1'
+  s.version          = '3.1.1'
   s.summary          = 'A Flutter plugin for Android Version Update.'
   s.description      = <<-DESC
 A Flutter plugin for Android Version Update.

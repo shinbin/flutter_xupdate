@@ -1,41 +1,50 @@
-group 'com.xuexiang.flutter_xupdate'
-version '3.0.0'
+group = 'com.xuexiang.flutter_xupdate'
+version = '3.1.1'
 
 buildscript {
     repositories {
-        google { url'https://maven.aliyun.com/repository/google'}
-        maven { url 'https://maven.aliyun.com/repository/public' }
+        google()
+        mavenCentral()
     }
-
     dependencies {
-        classpath 'com.android.tools.build:gradle:7.2.0'
-    }
-}
-
-rootProject.allprojects {
-    repositories {
-        google { url'https://maven.aliyun.com/repository/google'}
-        maven { url 'https://maven.aliyun.com/repository/public' }
-        maven { url "https://jitpack.io" }
+        classpath 'com.android.tools.build:gradle:9.3.1'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.20'
     }
 }
 
 apply plugin: 'com.android.library'
 
+rootProject.allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven {
+            url = uri('https://jitpack.io')
+            content { includeGroup 'com.github.xuexiangjys' }
+        }
+        maven {
+            url = uri('https://maven.aliyun.com/repository/public')
+            content { includeGroup 'com.zhy' }
+        }
+    }
+}
+
 android {
-    compileSdkVersion 35
+    namespace = 'com.xuexiang.flutter_xupdate'
+    compileSdk = 36
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
 
     defaultConfig {
-        minSdkVersion 16
+        minSdk = 16
     }
-    lintOptions {
-        disable 'InvalidPackage'
-        abortOnError false
+
+    lint {
+        disable += 'InvalidPackage'
+        abortOnError = false
     }
 }
 
@@ -45,5 +54,4 @@ dependencies {
     implementation 'com.google.code.gson:gson:2.8.5'
     implementation 'com.zhy:okhttputils:2.6.2'
     implementation 'com.squareup.okhttp3:okhttp:3.12.12'
-
 }
